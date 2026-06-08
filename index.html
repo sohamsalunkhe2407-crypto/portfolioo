@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soham Salunkhe — UI Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+      <div class="nav__logo">S<span>.</span></div>
+      <input type="checkbox" id="nav-toggle" class="nav__toggle-input" />
+      <label for="nav-toggle" class="nav__hamburger">
+        <span></span><span></span><span></span>
+      </label>
+      <ul class="nav__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#service">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav__cta">Let's Talk</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__noise"></div>
+      <div class="hero__grid-lines"></div>
+
+      <div class="hero__tag">
+        <span class="dot"></span> Available for freelance work
+      </div>
+
+      <div class="hero__headline">
+        <div class="hero__line">
+          <span class="hero__word">Soham</span>
+        </div>
+        <div class="hero__line hero__line--italic">
+          <span class="hero__word delay-1">Crafting</span>
+        </div>
+        <div class="hero__line">
+          <span class="hero__word delay-2">Experiences</span>
+        </div>
+      </div>
+
+      <div class="hero__sub">
+        <div class="hero__role">
+          <span>UI / UX Designer</span>
+          <span class="sep">—</span>
+          <span>Frontend Developer</span>
+        </div>
+        <p class="hero__desc">
+          I turn complex ideas into elegant, user-centred digital products.
+          Passionate about the space where aesthetics meets function.
+        </p>
+      </div>
+
+      <div class="hero__actions">
+        <a href="#portfolio" class="btn btn--primary">View Work</a>
+        <a href="#about" class="btn btn--ghost">About Me</a>
+      </div>
+
+      <div class="hero__scroll">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+
+      <div class="hero__stat-strip">
+        <div class="hero__stat">
+          <span class="hero__stat-num">5<sup>+</sup></span>
+          <span class="hero__stat-label">Projects</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">5<sup>+</sup></span>
+          <span class="hero__stat-label">Happy Clients</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">1<sup>+</sup></span>
+          <span class="hero__stat-label">Years Exp.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about__inner">
+        <div class="about__left">
+          <div class="about__img-wrap">
+            <img src="ss jpg.jpg" alt="Soham Salunkhe" class="about__img" />
+            <div class="about__img-border"></div>
+            <div class="about__img-accent">UI</div>
+          </div>
+        </div>
+        <div class="about__right">
+          <p class="section__eyebrow">01 — About</p>
+          <h2 class="section__title">A bit<br /><em>about me</em></h2>
+          <p class="about__body">
+            A passionate web developer with a creative flair and a knack for
+            turning visions into reality. My journey began with a fascination
+            for coding and design, evolving into a career that blends aesthetics
+            with functionality.
+          </p>
+          <p class="about__body">
+            With a focus on user experience and a commitment to staying current
+            with industry trends, I create web solutions that not only meet but
+            exceed expectations.
+          </p>
+          <div class="about__skills">
+            <span>Figma</span><span>React</span><span>CSS</span>
+            <span>Node.js</span><span>Webflow</span><span>GSAP</span>
+          </div>
+          <a href="#" class="btn btn--primary">Download CV <i class="ri-download-line"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="service">
+      <div class="services__inner">
+        <div class="services__header">
+          <p class="section__eyebrow">02 — Services</p>
+          <h2 class="section__title">What I<br /><em>do best</em></h2>
+        </div>
+        <div class="services__grid">
+          <div class="service-card">
+            <div class="service-card__num">01</div>
+            <div class="service-card__icon"><i class="ri-window-fill"></i></div>
+            <h3>Website Design</h3>
+            <p>User-friendly interfaces that engage visitors and help you achieve your online goals effortlessly.</p>
+            <div class="service-card__arrow"><i class="ri-arrow-right-up-line"></i></div>
+          </div>
+          <div class="service-card service-card--accent">
+            <div class="service-card__num">02</div>
+            <div class="service-card__icon"><i class="ri-store-line"></i></div>
+            <h3>E-commerce</h3>
+            <p>Secure, scalable, user-centric online stores that enhance the shopping experience and drive conversions.</p>
+            <div class="service-card__arrow"><i class="ri-arrow-right-up-line"></i></div>
+          </div>
+          <div class="service-card">
+            <div class="service-card__num">03</div>
+            <div class="service-card__icon"><i class="ri-smartphone-line"></i></div>
+            <h3>Mobile Development</h3>
+            <p>iOS to Android — apps that deliver seamless performance and keep users coming back for more.</p>
+            <div class="service-card__arrow"><i class="ri-arrow-right-up-line"></i></div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio section" id="portfolio">
+      <div class="portfolio__inner">
+        <div class="portfolio__header">
+          <p class="section__eyebrow">03 — Portfolio</p>
+          <h2 class="section__title">Selected<br /><em>work</em></h2>
+          <p class="portfolio__desc">
+            A showcase of diverse projects demonstrating skills in web
+            development, design, and beyond.
+          </p>
+        </div>
+
+        <div class="portfolio__grid">
+
+          <div class="project-card">
+            <div class="project-card__top">
+              <h4>Portfolio Website</h4>
+              <span class="project-card__badge">HTML · CSS</span>
+            </div>
+            <p>Personal responsive portfolio built using HTML and CSS with smooth animations and modern layout techniques.</p>
+            <div class="project-card__footer">
+              <span class="project-card__year">2026</span>
+              <a href="#" class="project-card__link" aria-label="View project"><i class="ri-arrow-right-up-line"></i></a>
+            </div>
+          </div>
+
+          <div class="project-card project-card--highlight">
+            <div class="project-card__top">
+              <h4>Student Management System</h4>
+              <span class="project-card__badge">Java</span>
+            </div>
+            <p>Java-based desktop application for managing student records, grades, and attendance with a clean GUI interface.</p>
+            <div class="project-card__footer">
+              <span class="project-card__year">2026</span>
+              <a href="#" class="project-card__link" aria-label="View project"><i class="ri-arrow-right-up-line"></i></a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-card__top">
+              <h4>Calculator App</h4>
+              <span class="project-card__badge">Python</span>
+            </div>
+            <p>Python calculator using GUI concepts with support for scientific operations and an intuitive, clean interface.</p>
+            <div class="project-card__footer">
+              <span class="project-card__year">2026</span>
+              <a href="#" class="project-card__link" aria-label="View project"><i class="ri-arrow-right-up-line"></i></a>
+            </div>
+          </div>
+
+          
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="contact__inner">
+        <div class="contact__left">
+          <p class="section__eyebrow">04 — Contact</p>
+          <h2 class="section__title">Let's build<br /><em>something great</em></h2>
+          <p class="contact__body">
+            Have a project in mind? I'd love to hear about it. Send me a
+            message and let's talk about how we can work together.
+          </p>
+          <div class="contact__socials">
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-fill"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="#" aria-label="Behance"><i class="ri-behance-fill"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="ri-dribbble-line"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="ri-pinterest-line"></i></a>
+          </div>
+        </div>
+        <div class="contact__right">
+          <div class="contact__email-block">
+            <span>Email me at</span>
+            <a href="mailto:sohamsalunkhe2407@gmail.com" class="contact__email">sohamsalunkhe2407@gmail.com</a>
+          </div>
+          <div class="contact__cta-wrap">
+            <a href="mailto:sohamsalunkhe2407@gmail.com" class="btn btn--primary btn--large">
+              Start a Project <i class="ri-arrow-right-line"></i>
+            </a>
+          </div>
+          <div class="contact__availability">
+            <span class="dot dot--green"></span>
+            Currently available for new projects
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <span class="footer__logo">S<em>.</em></span>
+        <p>© 2026 Soham Salunkhe. All rights reserved.</p>
+        <p class="footer__back"><a href="#home">Back to top ↑</a></p>
+      </div>
+    </footer>
+
+    <!-- CURSOR GLOW ORB -->
+    <div id="glow-cursor" aria-hidden="true"></div>
+
+    <script>
+      // ── Cursor glow orb ──────────────────────────────────────────
+      const orb = document.getElementById('glow-cursor');
+      let mx = window.innerWidth / 2, my = window.innerHeight / 2;
+      let cx = mx, cy = my;
+
+      document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+
+      function lerp(a, b, t) { return a + (b - a) * t; }
+      function tick() {
+        cx = lerp(cx, mx, 0.1);
+        cy = lerp(cy, my, 0.1);
+        orb.style.transform = `translate(${cx}px, ${cy}px)`;
+        requestAnimationFrame(tick);
+      }
+      tick();
+
+      // ── Per-section spotlight glow ────────────────────────────────
+      const glowSections = document.querySelectorAll(
+        '.hero, .about, .services, .portfolio, .contact'
+      );
+      document.addEventListener('mousemove', e => {
+        glowSections.forEach(section => {
+          const rect = section.getBoundingClientRect();
+          section.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          section.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        });
+      });
+
+      // ── Service card inner glow ───────────────────────────────────
+      document.querySelectorAll('.service-card').forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--cx', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--cy', `${e.clientY - rect.top}px`);
+        });
+      });
+
+      // ── Project card inner glow ───────────────────────────────────
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--cx', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--cy', `${e.clientY - rect.top}px`);
+        });
+      });
+
+      // ── Project card 3D tilt ──────────────────────────────────────
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width  - 0.5;
+          const y = (e.clientY - rect.top)  / rect.height - 0.5;
+          card.style.transform = `perspective(700px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) scale(1.02)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+    </script>
+
+  </body>
+</html>
